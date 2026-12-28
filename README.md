@@ -285,7 +285,7 @@ See [BENCHMARK.md](/home/antoinefa/src/voxtral-ts/BENCHMARK.md).
 
 ## CI / Release
 
-The repository now ships a GitHub Actions workflow in `.github/workflows/typescript-ci.yml` modeled after `graphify`.
+The repository now ships a GitHub Actions workflow in `.github/workflows/typescript-ci.yml` modeled after `engram`.
 
 It does four things:
 
